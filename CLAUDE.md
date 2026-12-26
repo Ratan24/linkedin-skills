@@ -4,6 +4,12 @@ This file is for any Claude Code agent working on this repository. Read it
 before making changes. Conventions here are mandatory unless the user asks
 otherwise.
 
+## Review context
+
+Read [the LinkedIn Skills handoff](docs/LINKEDIN_SKILLS_HANDOFF.md) for the
+reviewed revision, findings, and open work. Check which findings still apply
+to the current revision. Keep private author data and credentials out of Git.
+
 ## Versioning
 
 - Single source of truth: `.claude-plugin/plugin.json`,
